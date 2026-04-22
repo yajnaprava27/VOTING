@@ -1,0 +1,75 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #66c7ea, #764ba2);
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    width: 720px;
+    margin: 70px auto;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #667eea;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+.vote-buttons button {
+    width: 100%;
+}
+
+.danger {
+    background: #e53e3e;
+}
+
+.danger:hover {
+    background: #c53030;
+}
+
+.bar {
+    height: 20px;
+    background: #48bb78;
+    border-radius: 5px;
+    margin-top: 5px;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+}

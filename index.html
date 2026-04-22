@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🗳️ Smart Voting System</h1>
+
+        <!-- LOGIN -->
+        <div id="loginSection" class="card">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Enter username">
+            <button onclick="login()">Login</button>
+        </div>
+
+        <!-- APP -->
+        <div id="app" style="display:none;">
+
+            <div class="card">
+                <h2>Welcome, <span id="userDisplay"></span></h2>
+            </div>
+
+            <!-- VOTING -->
+            <div class="card">
+                <h2>Cast Your Vote</h2>
+
+                <select id="age">
+                    <option value="">Select Age Group</option>
+                    <option>18-25</option>
+                    <option>26-40</option>
+                    <option>41-60</option>
+                    <option>60+</option>
+                </select>
+
+                <select id="area">
+                    <option value="">Select Area</option>
+                    <option>Urban</option>
+                    <option>Semi-Urban</option>
+                    <option>Rural</option>
+                </select>
+
+                <div id="voteSection" class="vote-buttons"></div>
+            </div>
+
+            <!-- RESULTS -->
+            <div class="card">
+                <h2>Live Results</h2>
+
+                <div class="filters">
+                    <select id="filterAge" onchange="renderResults()">
+                        <option value="all">All Ages</option>
+                        <option>18-25</option>
+                        <option>26-40</option>
+                        <option>41-60</option>
+                        <option>60+</option>
+                    </select>
+
+                    <select id="filterArea" onchange="renderResults()">
+                        <option value="all">All Areas</option>
+                        <option>Urban</option>
+                        <option>Semi-Urban</option>
+                        <option>Rural</option>
+                    </select>
+                </div>
+
+                <div id="results"></div>
+            </div>
+
+            <!-- ADMIN -->
+            <div class="card admin">
+                <h2>Admin Panel</h2>
+                <input type="text" id="newCandidate" placeholder="Candidate name">
+                <button onclick="addCandidate()">Add</button>
+                <button class="danger" onclick="resetVotes()">Reset</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
